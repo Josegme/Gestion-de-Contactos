@@ -1,0 +1,330 @@
+========================================
+GESTIÓN DE CONTACTOS EMPRESARIALES
+========================================
+Versión 1.0.0
+
+AUTOR: José Gustavo M. Escobar
+
+DESCRIPCIÓN:
+Software de escritorio para gestionar contactos empresariales con sistema
+de rubros, búsqueda avanzada y exportación a Excel/PDF.
+
+========================================
+INSTALACIÓN
+========================================
+
+1. Extraer todos los archivos de este ZIP en una carpeta de su preferencia
+   Ejemplo: C:\Programas\GestionContactos\
+
+2. Ejecutar el archivo: GestionContactos.exe
+
+3. ¡Listo! El programa está funcionando
+
+NOTA: No requiere instalación de Python ni otras dependencias.
+      Todo está incluido en el ejecutable.
+
+========================================
+PRIMER USO
+========================================
+
+Al ejecutar por primera vez:
+- Se creará automáticamente la base de datos
+- Se crearán las carpetas necesarias (data, exports, backups, logs)
+- Se cargarán los rubros predefinidos
+
+========================================
+CARACTERÍSTICAS PRINCIPALES
+========================================
+
+✓ Gestión de empresas y contactos
+✓ Sistema de rubros predefinidos y personalizables (crear, editar, activar/desactivar, eliminar)
+✓ Búsqueda en tiempo real
+✓ Filtros por rubro y localidad
+✓ Exportación a Excel (.xlsx)
+✓ Exportación a PDF (.pdf)
+✓ Sistema de backup automático
+✓ Columnas personalizadas (crear, editar, activar/desactivar, eliminar)
+✓ Validación de emails y teléfonos
+
+========================================
+ESTRUCTURA DE CARPETAS
+========================================
+
+GestionContactos.exe     → Ejecutable principal
+data/                    → Base de datos (contactos.db)
+exports/                 → Archivos Excel y PDF exportados
+backups/                 → Copias de seguridad automáticas
+logs/                    → Registro de errores y actividad
+
+========================================
+USO BÁSICO
+========================================
+
+AGREGAR EMPRESA:
+1. Clic en "Nueva Empresa" o Ctrl+N
+2. Completar datos obligatorios (Nombre y Rubro)
+3. Guardar
+
+AGREGAR CONTACTO:
+1. Clic en "Nuevo Contacto" o Ctrl+Shift+N
+2. Seleccionar empresa
+3. Completar datos del contacto
+4. Guardar
+
+BUSCAR:
+- Escribir en el campo de búsqueda (busca en todos los campos)
+- Usar filtros por rubro o localidad
+- Combinar búsqueda con filtros
+
+EXPORTAR:
+1. Aplicar filtros si desea exportar solo algunos registros
+2. Clic en "Exportar" → Excel o PDF
+3. Seleccionar opciones
+4. Guardar archivo
+
+BACKUP:
+- Menú Archivo → Backup de Base de Datos
+- Se crea automáticamente en la carpeta backups/
+- Se mantienen los últimos 10 backups
+
+RESTAURAR:
+- Menú Archivo → Restaurar Backup
+- Seleccionar archivo de backup
+- Confirmar restauración
+
+========================================
+ATAJOS DE TECLADO
+========================================
+
+Ctrl+N          → Nueva Empresa
+Ctrl+Shift+N    → Nuevo Contacto
+Ctrl+F          → Enfocar búsqueda
+Ctrl+E         → Exportar a Excel
+Ctrl+P          → Exportar a PDF
+Ctrl+L          → Limpiar filtros
+F5              → Refrescar tabla
+Delete          → Eliminar seleccionado
+Enter           → Editar seleccionado
+Esc             → Cancelar/Cerrar diálogo
+Ctrl+C          → Copiar celda seleccionada (en tabla)
+
+========================================
+REQUISITOS DEL SISTEMA
+========================================
+
+Sistema Operativo: Windows 7/8/10/11 (64 bits)
+RAM: 2 GB mínimo
+Espacio en disco: 200 MB
+Resolución: 1024x768 o superior
+
+========================================
+SOLUCIÓN DE PROBLEMAS
+========================================
+
+PROBLEMA: El programa no inicia
+SOLUCIÓN: 
+- Verificar que todos los archivos estén extraídos
+- Ejecutar como administrador (clic derecho → Ejecutar como administrador)
+- Verificar antivirus (puede estar bloqueando el .exe)
+- Revisar archivo logs/app_YYYYMMDD.log para errores
+
+PROBLEMA: No se pueden exportar archivos
+SOLUCIÓN:
+- Verificar permisos de escritura en la carpeta exports/
+- Cerrar archivos Excel/PDF si están abiertos
+- Verificar que haya espacio en disco suficiente
+
+PROBLEMA: Error al abrir la base de datos
+SOLUCIÓN:
+- Verificar que la carpeta data/ existe
+- Restaurar desde un backup
+- Eliminar el archivo data/contactos.db y reiniciar (se creará nuevo)
+- Verificar permisos de escritura
+
+PROBLEMA: El programa está lento
+SOLUCIÓN:
+- Hacer backup y compactar base de datos
+- Eliminar registros antiguos innecesarios
+- Verificar que no haya antivirus escaneando constantemente
+- Cerrar otros programas que consuman recursos
+
+PROBLEMA: No aparecen los rubros predefinidos
+SOLUCIÓN:
+- Esto solo ocurre la primera vez que se ejecuta
+- Si no aparecen, cerrar y volver a abrir el programa
+- Verificar que la base de datos se creó correctamente
+
+========================================
+BACKUP Y SEGURIDAD
+========================================
+
+IMPORTANTE: 
+- Hacer backups periódicos de sus datos
+- Los backups se guardan en la carpeta backups/
+- Puede copiar manualmente el archivo data/contactos.db a lugar seguro
+- Se recomienda hacer backup antes de actualizar el software
+- Se mantienen automáticamente los últimos 10 backups
+
+HACER BACKUP MANUAL:
+1. Menú Archivo → Backup de Base de Datos
+2. El archivo se creará en backups/backup_YYYYMMDD_HHMMSS.db
+3. Copiar este archivo a ubicación segura (USB, nube, etc.)
+
+RESTAURAR BACKUP:
+1. Menú Archivo → Restaurar Backup
+2. Seleccionar el archivo de backup (.db o .zip)
+3. Confirmar restauración
+4. El programa creará un backup automático antes de restaurar
+
+========================================
+GESTIÓN DE RUBROS
+========================================
+
+Los rubros permiten categorizar las empresas. Puede gestionarlos desde:
+
+Menú Editar → Gestionar Rubros
+
+FUNCIONALIDADES:
+✓ Crear: Agregar nuevos rubros personalizados
+✓ Editar: Modificar el nombre de un rubro existente
+✓ Activar/Desactivar: Ocultar rubros sin eliminar (útil para limpiar listas)
+✓ Eliminar: Eliminar permanentemente un rubro (solo si está desactivado y no tiene empresas asociadas)
+
+IMPORTANTE:
+- Solo se pueden eliminar rubros DESACTIVADOS
+- No se pueden eliminar rubros que tienen empresas asociadas
+- Al eliminar un rubro, se elimina permanentemente (no se puede deshacer)
+
+PROCESO PARA ELIMINAR UN RUBRO:
+1. Desactivar el rubro (botón "Activar/Desactivar")
+2. Eliminar o cambiar el rubro de todas las empresas asociadas
+3. Luego podrá eliminarlo permanentemente con el botón "Eliminar"
+
+========================================
+COLUMNAS PERSONALIZADAS
+========================================
+
+Puede agregar campos adicionales a los contactos:
+
+1. Menú Editar → Gestionar Columnas Personalizadas
+2. Click en "Nueva Columna"
+3. Ingresar nombre y seleccionar tipo:
+   - Texto: Para cualquier texto
+   - Número: Para valores numéricos
+   - Fecha: Para fechas (formato: DD/MM/YYYY)
+   - URL: Para enlaces web
+4. Los campos aparecerán automáticamente al crear/editar contactos
+
+FUNCIONALIDADES:
+✓ Crear: Agregar nuevas columnas personalizadas
+✓ Editar: Modificar el nombre de una columna
+✓ Activar/Desactivar: Ocultar columnas sin eliminar (útil para limpiar vistas)
+✓ Eliminar: Eliminar permanentemente una columna (elimina también todos los datos asociados)
+
+IMPORTANTE:
+- Al eliminar una columna, se PERDERÁN TODOS los datos de esa columna en todos los contactos
+- Esta acción NO se puede deshacer
+- El sistema mostrará una advertencia indicando cuántos datos se perderán
+
+EJEMPLOS DE USO:
+- LinkedIn: Tipo URL
+- Cumpleaños: Tipo Fecha
+- Notas: Tipo Texto
+- Número de cliente: Tipo Número
+
+========================================
+EXPORTACIÓN
+========================================
+
+EXPORTAR A EXCEL:
+- Seleccionar registros a exportar (todos/filtrados/seleccionados)
+- Seleccionar columnas a incluir
+- El archivo Excel incluirá:
+  * Formato profesional con colores
+  * Hipervínculos en emails y URLs
+  * Filtros automáticos
+  * Encabezados formateados
+
+EXPORTAR A PDF:
+- Seleccionar formato (todos/filtrados/seleccionados)
+- Seleccionar columnas
+- Configurar orientación (vertical/horizontal)
+- Personalizar título
+- Incluir fecha y número de página
+
+TIP: Use filtros antes de exportar para exportar solo los datos necesarios
+
+========================================
+SOPORTE Y CONTACTO
+========================================
+
+Para consultas, sugerencias o reporte de errores:
+
+Desarrollado por: José Gustavo M. Escobar
+
+Logs de errores: Revisar carpeta logs/
+
+========================================
+LICENCIA Y DERECHOS
+========================================
+
+© 2024 José Gustavo M. Escobar
+Todos los derechos reservados.
+
+Este software es de uso personal/comercial.
+
+========================================
+HISTORIAL DE VERSIONES
+========================================
+
+Versión 1.0.0 (Diciembre 2024)
+- Lanzamiento inicial
+- Gestión de empresas y contactos
+- Exportación Excel y PDF
+- Sistema de backups
+- Columnas personalizadas
+- Búsqueda y filtrado avanzado
+- Eliminación permanente de rubros (con validaciones de seguridad)
+- Eliminación permanente de columnas personalizadas (con advertencias)
+
+========================================
+CONSEJOS Y MEJORES PRÁCTICAS
+========================================
+
+ORGANIZACIÓN:
+- Use los rubros para categorizar empresas
+- Complete todos los campos disponibles para mejores búsquedas
+- Use columnas personalizadas para información específica de su negocio
+
+BACKUP:
+- Haga backups semanales o mensuales
+- Guarde backups en ubicación externa (USB, nube)
+- Antes de actualizar, siempre haga backup
+
+BÚSQUEDA:
+- Use términos específicos para resultados más precisos
+- Combine filtros para encontrar exactamente lo que necesita
+- La búsqueda busca en todos los campos, no solo nombres
+
+EXPORTACIÓN:
+- Antes de exportar, aplique filtros para reducir la cantidad de datos
+- Seleccione solo las columnas necesarias para archivos más pequeños
+- Use Excel para análisis de datos, PDF para presentaciones
+
+MANTENIMIENTO:
+- Revise periódicamente y elimine contactos/empresas obsoletos
+- Mantenga la base de datos organizada
+- Los logs ayudan a identificar problemas
+
+========================================
+¿NECESITA AYUDA?
+========================================
+
+Si tiene problemas:
+1. Revise esta guía (LEEME.txt)
+2. Revise los archivos de log en logs/
+3. Consulte el README.md para información técnica
+4. Contacte al soporte
+
+========================================
+
