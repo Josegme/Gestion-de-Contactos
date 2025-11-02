@@ -443,9 +443,9 @@ Las contribuciones son bienvenidas. Por favor:
 
 Desarrollador del software Gestión de Contactos Empresariales v1.0.0
 
-- 📧 Email: [Agregar tu email]
-- 💼 LinkedIn: [Agregar tu LinkedIn]
-- 🐙 GitHub: [@tu-usuario]
+- 📧 Email: josegmescobar@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/joseescobardev/
+- 🐙 GitHub: https://github.com/Josegme/
 
 ---
 
@@ -453,7 +453,7 @@ Desarrollador del software Gestión de Contactos Empresariales v1.0.0
 
 Este proyecto es de código propietario. Todos los derechos reservados.
 
-© 2024 José Gustavo M. Escobar
+© 2025 José Gustavo M. Escobar
 
 ---
 
